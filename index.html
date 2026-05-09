@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="AFFA GROSIR - Distributor timbangan digital berkualitas untuk usaha laundry, sembako, ekspedisi, toko buah, industri & UMKM. Harga grosir, akurasi tinggi, bergaransi resmi.">
+    <meta name="keywords" content="timbangan digital, timbangan meja, timbangan duduk, timbangan gantung, AFFA GROSIR, harga grosir, timbangan laundry, timbangan ekspedisi">
+    <meta name="author" content="AFFA GROSIR">
+    <title>AFFA GROSIR | Distributor Timbangan Digital - Harga Grosir & Akurasi Jepang</title>
+    <!-- Google Fonts & Tailwind -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome & Swiper v12 & AOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Bottom Mobile CTA -->
+    <div class="sticky-bottom-btn">
+        <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20mau%20order%20timbangan" class="btn-wa text-white font-bold py-2 px-4 rounded-full flex items-center gap-2 shadow-md"><i class="fab fa-whatsapp"></i> Chat WA</a>
+        <a href="#produk" class="bg-blue-700 text-white font-bold py-2 px-5 rounded-full shadow-md"><i class="fas fa-shopping-cart"></i> Pesan</a>
+    </div>
+
+    <!-- Floating WhatsApp & ScrollTop -->
+    <div class="fixed bottom-6 right-5 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20butuh%20info%20produk" target="_blank" class="btn-wa text-white p-3 rounded-full shadow-xl transition hover:scale-110 flex items-center justify-center w-12 h-12"><i class="fab fa-whatsapp text-2xl"></i></a>
+        <button id="scrollTopBtn" class="bg-blue-800 hover:bg-blue-900 text-white p-3 rounded-full shadow-xl transition opacity-0 invisible w-12 h-12"><i class="fas fa-arrow-up"></i></button>
+    </div>
+
+    <!-- TRANSPARENT NAVBAR - No Background, Inside Hero -->
+    <nav id="navbar" class="navbar-transparent">
+        <div class="container mx-auto px-5 lg:px-12 py-2 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="logo.png" style="width: 100px; height: auto;" onerror="this.src='https://placehold.co/100x50/FFFFFF/white?text=NANKAI'" 
+                     alt="NANKAI Japan Technology Logo" 
+                     class="nav-logo-img">
+                <div class="hidden sm:block h-6 w-px bg-white/30"></div>
+                <span class="hidden sm:inline text-lg font-bold logo-text">AFFA <span class="text-blue-300">GROSIR</span></span>
+            </div>
+            <div class="hidden lg:flex items-center space-x-7">
+                <a href="#home" class="nav-link transition">Home</a>
+                <a href="#produk" class="nav-link transition">Produk</a>
+                <a href="#kategori" class="nav-link transition">Kategori</a>
+                <a href="#about" class="nav-link transition">Tentang</a>
+                <a href="#keunggulan" class="nav-link transition">Keunggulan</a>
+                <a href="#testimoni" class="nav-link transition">Testimoni</a>
+                <a href="#faq" class="nav-link transition">FAQ</a>
+                <a href="#kontak" class="nav-link transition">Kontak</a>
+            </div>
+            <div class="flex gap-3">
+                <a href="https://wa.me/6282156436190" target="_blank" class="hidden md:flex btn-wa-outline text-white px-5 py-2 rounded-full text-sm font-semibold items-center gap-2 shadow-md"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <button id="mobileMenuBtn" class="lg:hidden text-white text-2xl focus:outline-none"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Menu (transparent friendly) -->
+        <div id="mobileMenu" class="hidden lg:hidden mobile-menu-transparent px-5 pb-5 pt-2 flex flex-col gap-3 shadow-xl">
+            <a href="#home" class="py-2 text-white/90 hover:text-white">Home</a>
+            <a href="#produk" class="py-2 text-white/90 hover:text-white">Produk</a>
+            <a href="#kategori" class="py-2 text-white/90 hover:text-white">Kategori</a>
+            <a href="#about" class="py-2 text-white/90 hover:text-white">Tentang</a>
+            <a href="#keunggulan" class="py-2 text-white/90 hover:text-white">Keunggulan</a>
+            <a href="#testimoni" class="py-2 text-white/90 hover:text-white">Testimoni</a>
+            <a href="#faq" class="py-2 text-white/90 hover:text-white">FAQ</a>
+            <a href="#kontak" class="py-2 text-white/90 hover:text-white">Kontak</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- FULLSCREEN HERO SECTION - Image Slider Only, Navbar Overlay -->
+        <section id="home" class="hero-fullscreen">
+            <div class="hero-swiper swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" style="background-image: linear-gradient(135deg, #0a1e38 0%, #0a2a4a 100%), url('https://placehold.co/1600x900/1E3A8A/white?text=DAIJIN+30KG'); background-blend-mode: overlay;">
+                        <div class="hero-content">
+                            <span class="slide-caption text-white"><i class="fas fa-microchip mr-2"></i> Japan Technology | Akurasi Tinggi</span>
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">DAIJIN 30KG <br><span class="text-blue-300">Digital Scale</span></h1>
+                            <p class="text-white/90 text-lg mt-4 max-w-lg">Timbangan meja stainless steel, kapasitas 30kg akurasi 5gr. Cocok untuk warung sembako & toko kelontong.</p>
+                            <div class="cta-buttons">
+                                <a href="#produk" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2"><i class="fas fa-box"></i> Lihat Produk</a>
+                                <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20DAIJIN%2030KG" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white px-6 py-3 rounded-full font-semibold transition flex items-center gap-2 border border-white/30"><i class="fab fa-whatsapp"></i> Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: linear-gradient(135deg, #0f2b42 0%, #0b1f38 100%), url('https://placehold.co/1600x900/2563EB/white?text=BENZ+40KG'); background-blend-mode: overlay;">
+                        <div class="hero-content">
+                            <span class="slide-caption text-white"><i class="fas fa-bolt"></i> Best Seller | Double Display</span>
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">BENZ 40KG <br><span class="text-blue-300">Premium Accuracy</span></h1>
+                            <p class="text-white/90 text-lg mt-4 max-w-lg">Papan stainless tebal, akurasi tinggi. Ideal untuk laundry, buah-buahan, ekspedisi.</p>
+                            <div class="cta-buttons">
+                                <a href="#produk" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2"><i class="fas fa-box"></i> Lihat Produk</a>
+                                <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20BENZ%2040KG" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white px-6 py-3 rounded-full font-semibold transition flex items-center gap-2 border border-white/30"><i class="fab fa-whatsapp"></i> Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: linear-gradient(135deg, #0a2a3b 0%, #071d2f 100%), url('https://placehold.co/1600x900/103B6F/white?text=NANKAI+Industrial'); background-blend-mode: overlay;">
+                        <div class="hero-content">
+                            <span class="slide-caption text-white"><i class="fas fa-industry"></i> Heavy Duty | Kapasitas Besar</span>
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">NANKAI 150KG <br><span class="text-blue-300">Lipat & Double Display</span></h1>
+                            <p class="text-white/90 text-lg mt-4 max-w-lg">Timbangan duduk papan bordes anti slip, bisa dilipat. Cocok untuk beras, sayur, hasil bumi.</p>
+                            <div class="cta-buttons">
+                                <a href="#produk" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2"><i class="fas fa-box"></i> Lihat Produk</a>
+                                <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20NANKAI%20150KG" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white px-6 py-3 rounded-full font-semibold transition flex items-center gap-2 border border-white/30"><i class="fab fa-whatsapp"></i> Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: linear-gradient(135deg, #142c44 0%, #0e2338 100%), url('https://placehold.co/1600x900/2D3748/white?text=CRANE+SCALE'); background-blend-mode: overlay;">
+                        <div class="hero-content">
+                            <span class="slide-caption text-white"><i class="fas fa-hook"></i> Timbangan Gantung | 1 Ton</span>
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">CRANE SCALE <br><span class="text-blue-300">Kapasitas 1 Ton</span></h1>
+                            <p class="text-white/90 text-lg mt-4 max-w-lg">Akurasi tinggi, kalibrasi BMKG, cocok untuk industri, bahan bangunan, dan gudang.</p>
+                            <div class="cta-buttons">
+                                <a href="#produk" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2"><i class="fas fa-box"></i> Lihat Produk</a>
+                                <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20CRANE%20SCALE" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white px-6 py-3 rounded-full font-semibold transition flex items-center gap-2 border border-white/30"><i class="fab fa-whatsapp"></i> Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="background-image: linear-gradient(135deg, #0b2a3f 0%, #061a2c 100%), url('https://placehold.co/1600x900/1E3A8A/white?text=PANDA+1+TON'); background-blend-mode: overlay;">
+                        <div class="hero-content">
+                            <span class="slide-caption text-white"><i class="fas fa-truck"></i> Cargo & Industri Berat</span>
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">PANDA 1 TON <br><span class="text-blue-300">Super Heavy Duty</span></h1>
+                            <p class="text-white/90 text-lg mt-4 max-w-lg">Papan bordes anti slip + roda besi. Untuk usaha cargo, toko beras, dan hasil bumi skala besar.</p>
+                            <div class="cta-buttons">
+                                <a href="#produk" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2"><i class="fas fa-box"></i> Lihat Produk</a>
+                                <a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20PANDA%201%20TON" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white px-6 py-3 rounded-full font-semibold transition flex items-center gap-2 border border-white/30"><i class="fab fa-whatsapp"></i> Beli Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce hidden md:block">
+                    <div class="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center"><div class="w-1 h-2 bg-white rounded-full mt-2 animate-pulse"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right"><img src="https://placehold.co/600x450/0B2F5F/white?text=AFFA+Grosir+Warehouse" class="rounded-2xl shadow-xl" alt="tentang affa grosir"></div>
+                <div data-aos="fade-left"><h2 class="text-3xl font-bold">AFFA GROSIR <span class="text-blue-700">#Distributor Terpercaya</span></h2><p class="text-gray-600 mt-4 leading-relaxed">Kami menyediakan timbangan digital berkualitas tinggi untuk berbagai kebutuhan bisnis: Laundry, Sembako, Ekspedisi, Toko Buah, Industri, Gudang, Cargo, dan UMKM. Dengan teknologi Jepang dan garansi resmi, pastikan bisnis Anda mendapatkan akurasi terbaik.</p><div class="flex flex-wrap gap-3 mt-6"><span class="bg-blue-50 px-4 py-2 rounded-full text-sm shadow-sm">🏪 Laundry</span><span class="bg-blue-50 px-4 py-2 rounded-full shadow-sm">🛒 Sembako</span><span class="bg-blue-50 px-4 py-2 rounded-full shadow-sm">📦 Ekspedisi</span><span class="bg-blue-50 px-4 py-2 rounded-full shadow-sm">🍎 Toko Buah</span><span class="bg-blue-50 px-4 py-2 rounded-full shadow-sm">🏭 Industri</span><span class="bg-blue-50 px-4 py-2 rounded-full shadow-sm">🚚 Cargo</span></div></div>
+            </div>
+        </section>
+
+        <!-- Keunggulan -->
+        <section id="keunggulan" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center"><h2 data-aos="fade-up" class="text-3xl font-bold">Kenapa Memilih <span class="text-blue-700">AFFA GROSIR?</span></h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-microchip text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Akurasi Jepang</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-shield-alt text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Bergaransi Resmi</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-tags text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Harga Grosir</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-shipping-fast text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Kirim Indonesia</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-headset text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Support Cepat</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-balance-scale text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Presisi Tinggi</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-award text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Sertifikasi BMKG</h3></div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition"><i class="fas fa-store text-3xl text-blue-700"></i><h3 class="font-bold mt-2">Ribuan UMKM</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kategori -->
+        <section id="kategori" class="py-20 bg-white"><div class="container mx-auto px-6"><h2 class="text-3xl font-bold text-center">Kategori <span class="text-blue-700">Produk</span></h2><div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+            <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl text-center hover:scale-105 transition shadow-md"><i class="fas fa-table text-4xl text-blue-800"></i><h3 class="text-xl font-bold mt-3">Timbangan Meja Digital</h3><p class="text-gray-500">25+ varian</p><a href="#produk" class="inline-block mt-3 text-blue-700 font-semibold">Lihat Produk →</a></div>
+            <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl text-center hover:scale-105 transition shadow-md"><i class="fas fa-chair text-4xl text-blue-800"></i><h3 class="text-xl font-bold mt-3">Timbangan Duduk Digital</h3><p class="text-gray-500">22+ varian</p><a href="#produk" class="inline-block mt-3 text-blue-700 font-semibold">Lihat Produk →</a></div>
+            <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl text-center hover:scale-105 transition shadow-md"><i class="fas fa-hook text-4xl text-blue-800"></i><h3 class="text-xl font-bold mt-3">Timbangan Gantung Digital</h3><p class="text-gray-500">12+ varian</p><a href="#produk" class="inline-block mt-3 text-blue-700 font-semibold">Lihat Produk →</a></div>
+        </div></div></section>
+
+        <!-- PRODUK GRID -->
+        <section id="produk" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-wrap justify-between items-center mb-8"><h2 class="text-3xl font-bold">Katalog <span class="text-blue-700">Unggulan</span></h2><div><input type="text" id="searchInput" placeholder="Cari produk..." class="border rounded-full px-5 py-2 w-64 shadow-sm focus:ring-blue-300"></div></div>
+                <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+                <div id="skeletonGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+            </div>
+        </section>
+
+        <!-- Testimoni Swiper -->
+        <section id="testimoni" class="py-20 bg-white"><div class="container mx-auto px-6"><h2 class="text-3xl font-bold text-center">Apa Kata <span class="text-blue-700">Pelanggan</span></h2><div class="swiper mySwiper mt-12 pb-12"><div class="swiper-wrapper">
+            <div class="swiper-slide"><div class="bg-gray-50 p-6 rounded-2xl shadow"><div class="text-yellow-500 mb-2">★★★★★</div><p class="text-gray-600">“Timbangan akurat, pengusaha laundry puas dengan pelayanan cepat!”</p><p class="mt-3 font-semibold">– Laundry Berkah</p></div></div>
+            <div class="swiper-slide"><div class="bg-gray-50 p-6 rounded-2xl shadow"><div class="text-yellow-500 mb-2">★★★★★</div><p class="text-gray-600">“Harga grosir termurah, toko saya semakin maju dan pelanggan percaya.”</p><p class="mt-3 font-semibold">– Toko Buah Segar</p></div></div>
+            <div class="swiper-slide"><div class="bg-gray-50 p-6 rounded-2xl shadow"><div class="text-yellow-500 mb-2">★★★★★</div><p class="text-gray-600">“Pengiriman cepat, support ramah. Produk original bergaransi.”</p><p class="mt-3 font-semibold">– Ekspedisi Cargo</p></div></div>
+            <div class="swiper-slide"><div class="bg-gray-50 p-6 rounded-2xl shadow"><div class="text-yellow-500 mb-2">★★★★★</div><p class="text-gray-600">“Sudah 3 kali belanja, timbangan double display memudahkan.”</p><p class="mt-3 font-semibold">– Pedagang Sembako</p></div></div>
+        </div><div class="swiper-pagination"></div></div></div></section>
+
+        <!-- FAQ Accordion -->
+        <section id="faq" class="py-20 bg-gray-50"><div class="container mx-auto px-6 max-w-4xl"><h2 class="text-3xl font-bold text-center mb-10">Pertanyaan <span class="text-blue-700">Umum</span></h2><div class="space-y-4">
+            <div class="bg-white rounded-xl shadow-sm"><button class="faq-btn w-full text-left p-5 font-semibold flex justify-between">Apakah bisa COD?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-5 pb-5 text-gray-500">Ya, tersedia COD untuk area Jabodetabek dan kota besar lainnya, konfirmasi ke CS.</div></div>
+            <div class="bg-white rounded-xl shadow-sm"><button class="faq-btn w-full text-left p-5 font-semibold flex justify-between">Apakah bisa kirim seluruh Indonesia?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-5 pb-5 text-gray-500">Tentu, kami melayani pengiriman ke seluruh Indonesia via JNE, SiCepat, dan cargo.</div></div>
+            <div class="bg-white rounded-xl shadow-sm"><button class="faq-btn w-full text-left p-5 font-semibold flex justify-between">Apakah produk bergaransi?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-5 pb-5 text-gray-500">Semua produk bergaransi resmi 1 tahun, termasuk sparepart.</div></div>
+            <div class="bg-white rounded-xl shadow-sm"><button class="faq-btn w-full text-left p-5 font-semibold flex justify-between">Berapa lama pengiriman?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-5 pb-5 text-gray-500">1-3 hari untuk Pulau Jawa, 3-7 hari untuk Luar Jawa.</div></div>
+            <div class="bg-white rounded-xl shadow-sm"><button class="faq-btn w-full text-left p-5 font-semibold flex justify-between">Apakah ready stock?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-5 pb-5 text-gray-500">Sebagian besar produk ready, untuk quantity besar bisa pre-order 3 hari.</div></div>
+        </div></div></section>
+
+        <!-- CTA Banner -->
+        <section class="py-16 gradient-premium text-white text-center"><div class="container mx-auto px-6"><h2 class="text-3xl md:text-4xl font-bold">Siap Tingkatkan Bisnis Anda?</h2><p class="mt-4 text-lg opacity-90">Dapatkan harga grosir & promo menarik langsung dari distributor.</p><div class="flex flex-wrap gap-4 justify-center mt-8"><a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20mau%20order%20grosir" class="bg-white text-blue-800 px-7 py-3 rounded-full font-bold shadow-lg hover:bg-gray-100 transition"><i class="fab fa-whatsapp"></i> Chat Sekarang</a><a href="#produk" class="border-2 border-white px-7 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-800 transition">Lihat Katalog</a></div></div></section>
+
+        <!-- Footer -->
+        <footer id="kontak" class="bg-gray-900 text-gray-300 pt-12 pb-6"><div class="container mx-auto px-6 grid md:grid-cols-4 gap-8"><div><h3 class="text-white text-xl font-bold">AFFA GROSIR</h3><p class="text-sm mt-2">Distributor timbangan digital terpercaya se-Indonesia.</p><div class="flex gap-3 mt-4 text-xl"><i class="fab fa-instagram hover:text-white cursor-pointer"></i><i class="fab fa-facebook hover:text-white cursor-pointer"></i><i class="fab fa-tiktok hover:text-white cursor-pointer"></i></div></div><div><h4 class="text-white font-semibold">Kontak</h4><p><i class="fas fa-phone-alt mr-2"></i> +62 821-5643-6190</p><p><i class="fab fa-whatsapp"></i> +62 821-5643-6190</p><p><i class="fas fa-envelope"></i> sales@affagrosir.com</p></div><div><h4 class="text-white font-semibold">Jam Operasional</h4><p>Senin - Sabtu: 08.00 - 17.00</p><p>Minggu: Tanya via WA</p></div><div><h4 class="text-white font-semibold">Alamat</h4><p>Pasar Baru, Jakarta Pusat</p><p>Indonesia</p></div></div><div class="border-t border-gray-800 mt-8 pt-6 text-center text-sm">© 2025 AFFA GROSIR. All rights reserved. Harga grosir timbangan digital berkualitas.</div></footer>
+
+    <!-- Modal & Scripts (same as before but keep full functionality) -->
+    <div id="productModal" class="fixed inset-0 bg-black bg-opacity-70 z-50 hidden items-center justify-center p-4 modal-transition"><div class="bg-white rounded-2xl max-w-md w-full p-6 relative shadow-2xl"><button id="closeModal" class="absolute top-3 right-4 text-gray-500 text-2xl hover:text-gray-700">&times;</button><h3 id="modalTitle" class="text-2xl font-bold">Detail Produk</h3><p id="modalDesc" class="mt-2 text-gray-600"></p><p id="modalPrice" class="mt-2 text-red-600 font-bold text-xl"></p><form id="orderForm"><input type="hidden" id="prodName"><input type="hidden" id="prodPrice"><div class="mt-4"><label class="block font-semibold">Nama Lengkap</label><input type="text" id="buyerName" required class="w-full border rounded-xl p-2"><label class="block font-semibold mt-2">Nomor WhatsApp</label><input type="tel" id="buyerPhone" required class="w-full border rounded-xl p-2"><label class="block font-semibold mt-2">Alamat Lengkap</label><textarea id="buyerAddress" rows="2" class="w-full border rounded-xl p-2"></textarea><label class="block font-semibold mt-2">Kota</label><input id="buyerCity" class="w-full border rounded-xl p-2"><label class="block font-semibold mt-2">Jumlah</label><input type="number" id="qty" value="1" min="1" class="w-full border rounded-xl p-2"><label class="block font-semibold mt-2">Metode Pembayaran</label><select id="paymentMethod" class="w-full border rounded-xl p-2"><option>Transfer Bank</option><option>COD (Bayar di Tempat)</option><option>QRIS</option></select><button type="submit" class="btn-wa text-white w-full py-2 rounded-xl mt-4 font-bold"><i class="fab fa-whatsapp"></i> Kirim ke WhatsApp</button></div></form></div></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        const products = [ /* keeping all product data same for brevity */ 
+            { name:"DAIJIN 30KG", capacity:"30kg / 5gr", price:500000, promo:395000, desc:"Timbangan meja digital stainless, cocok warung sembako & toko kelontong.", badge:"Promo", img:"https://placehold.co/400x300/1E3A8A/white?text=DAIJIN+30KG" },
+            { name:"BENZ 40KG", capacity:"40kg / 5gr", price:530000, promo:430000, desc:"Akurasi tinggi, papan stainless, ideal laundry & buah.", badge:"Best Seller", img:"https://placehold.co/400x300/2563EB/white?text=BENZ+40KG" },
+            { name:"KALTE MINI 40KG", capacity:"40kg / 5gr", price:300000, promo:250000, desc:"Portable, baterai+listrik, untuk laundry & bumbu.", badge:"Promo", img:"https://placehold.co/400x300/0F172A/white?text=KALTE+MINI" },
+            { name:"KALTE 40KG", capacity:"40kg / 5gr", price:350000, promo:295000, desc:"Dual display, cocok buah & sayur, paket.", badge:"", img:"https://placehold.co/400x300/2D3748/white?text=KALTE+40KG" },
+            { name:"KILOWEIGH 40KG", capacity:"40kg / 5gr", price:530000, promo:420000, desc:"Double display LED merah, ekspedisi & laundry.", badge:"Best Seller", img:"https://placehold.co/400x300/1F2937/white?text=KILOWEIGH+40KG" },
+            { name:"NANKAI PVC 40KG", capacity:"40kg / 5gr", price:325000, promo:275000, desc:"Papan cekung, cocok timbang telur & buah.", badge:"", img:"https://placehold.co/400x300/374151/white?text=NANKAI+PVC" },
+            { name:"MATRIX 40KG", capacity:"40kg / 5gr", price:550000, promo:450000, desc:"Presisi maksimal, laundry, daging, ikan.", badge:"Premium", img:"https://placehold.co/400x300/111827/white?text=MATRIX+40KG" },
+            { name:"NANKAI 35KG", capacity:"35kg / 2gr", price:500000, promo:395000, desc:"Stainless, ekspedisi & buah.", badge:"", img:"https://placehold.co/400x300/2C3E50/white?text=NANKAI+35KG" },
+            { name:"NANKAI STAINLESS 40KG", capacity:"40kg / 5gr", price:325000, promo:275000, desc:"Layar LCD depan belakang, stainless steel.", badge:"", img:"https://placehold.co/400x300/4B5563/white?text=NANKAI+SS" },
+            { name:"NANKAI 50KG", capacity:"50kg / 5gr", price:750000, promo:575000, desc:"Elegant, ekspedisi & buah", badge:"", img:"https://placehold.co/400x300/2563EB/white?text=NANKAI+50KG" },
+            { name:"PANDA 40KG", capacity:"40kg / 5gr", price:550000, promo:450000, desc:"Stainless, sayur, ayam, laundry.", badge:"", img:"https://placehold.co/400x300/1E3A8A/white?text=PANDA+40KG" },
+            { name:"RENKMHE 40KG", capacity:"40kg / 5gr", price:295000, promo:260000, desc:"Hitung otomatis total harga, cocok ikan & sayur.", badge:"Promo", img:"https://placehold.co/400x300/0F172A/white?text=RENKMHE" },
+            { name:"SOJIKYO CEKUNG 60KG", capacity:"60kg / 5gr", price:950000, promo:800000, desc:"Plat cekung stainless, telur & sembako.", badge:"", img:"https://placehold.co/400x300/2D3748/white?text=SOJIKYO+60KG" },
+            { name:"BENZ 150KG", capacity:"150kg / 20gr", price:1250000, promo:1100000, desc:"Timbangan duduk bersertifikat TERA, beras & pakan.", badge:"Grosir", img:"https://placehold.co/400x300/1F2937/white?text=BENZ+150KG" },
+            { name:"DAIJIN BORDES 100KG", capacity:"100kg / 10gr", price:1090000, promo:890000, desc:"Double display, bisa dilipat, rongsok & palawija.", badge:"", img:"https://placehold.co/400x300/4B5563/white?text=DAIJIN+BORDES" },
+            { name:"KILOWEIGH LIPAT 150KG", capacity:"150kg / 20gr", price:1300000, promo:1100000, desc:"Double display, sayur & buah grosir.", badge:"Best Seller", img:"https://placehold.co/400x300/374151/white?text=KILOWEIGH+150" },
+            { name:"MATRIX 300KG", capacity:"300kg / 50gr", price:1950000, promo:1700000, desc:"Papan bordes anti slip, roda besi, rongsok & cargo.", badge:"Heavy", img:"https://placehold.co/400x300/111827/white?text=MATRIX+300KG" },
+            { name:"NANKAI 150KG Lipat", capacity:"150kg / 20gr", price:1090000, promo:890000, desc:"Bisa lipat, double display, beras & sayur.", badge:"", img:"https://placehold.co/400x300/2C3E50/white?text=NANKAI+150" },
+            { name:"PANDA 1 TON", capacity:"1000kg / 500gr", price:3950000, promo:3700000, desc:"Cargo, toko beras, bordes anti slip & roda.", badge:"Best Seller", img:"https://placehold.co/400x300/1E3A8A/white?text=PANDA+1+TON" },
+            { name:"CRANE SCALE 1 TON", capacity:"1000kg / 100gr", price:1000000, promo:850000, desc:"Cocok bahan bangunan & industri.", badge:"", img:"https://placehold.co/400x300/374151/white?text=CRANE+SCALE" }
+        ];
+        function renderProducts(f=""){const g=document.getElementById("productGrid"),fl=products.filter(p=>p.name.toLowerCase().includes(f.toLowerCase())||p.desc.toLowerCase().includes(f));g.innerHTML=fl.map(p=>`<div class="bg-white rounded-2xl shadow-md card-scale overflow-hidden border border-gray-100"><img src="${p.img}" class="h-48 w-full object-cover" loading="lazy"><div class="p-4"><div class="flex justify-between"><h3 class="font-bold text-lg">${p.name}</h3>${p.badge?`<span class="badge-discount px-2 py-0.5 rounded-full text-[11px]">${p.badge}</span>`:''}</div><p class="text-gray-500 text-xs">${p.capacity}</p><div class="mt-2"><span class="line-through text-gray-400 text-sm">Rp${p.price.toLocaleString()}</span> <span class="text-red-600 font-extrabold text-xl">Rp${p.promo.toLocaleString()}</span></div><p class="text-gray-600 text-xs mt-1 line-clamp-2">${p.desc}</p><div class="flex gap-2 mt-3"><button class="detail-product bg-blue-50 text-blue-700 w-full py-2 rounded-full text-sm font-semibold hover:bg-blue-100" data-name="${p.name}" data-price="${p.promo}" data-desc="${p.desc}">Detail</button><a href="https://wa.me/6282156436190?text=Halo%20AFFA%20GROSIR%2C%20saya%20tertarik%20${p.name}%20Rp${p.promo.toLocaleString()}" class="btn-wa text-white py-2 px-3 rounded-full text-center text-sm"><i class="fab fa-whatsapp"></i></a></div></div></div>`).join('');attachDetailEvents();}
+        function attachDetailEvents(){document.querySelectorAll('.detail-product').forEach(btn=>{btn.addEventListener('click',()=>{document.getElementById('prodName').value=btn.dataset.name;document.getElementById('prodPrice').value=btn.dataset.price;document.getElementById('modalTitle').innerText=btn.dataset.name;document.getElementById('modalDesc').innerHTML=btn.dataset.desc;document.getElementById('modalPrice').innerHTML=`Harga: Rp${parseInt(btn.dataset.price).toLocaleString()}`;document.getElementById('productModal').classList.remove('hidden');document.getElementById('productModal').style.display='flex';});});}
+        document.getElementById("skeletonGrid").innerHTML='<div class="skeleton h-64 rounded-2xl"></div>'.repeat(4);
+        setTimeout(()=>{document.getElementById("skeletonGrid").style.display="none"; renderProducts();},400);
+        AOS.init({duration:800,once:true});
+        new Swiper('.hero-swiper',{loop:true,autoplay:{delay:5500,disableOnInteraction:false},pagination:{el:'.swiper-pagination',clickable:true},navigation:{nextEl:'.swiper-button-next',prevEl:'.swiper-button-prev'},effect:'fade',fadeEffect:{crossFade:true},speed:1200});
+        new Swiper('.mySwiper',{slidesPerView:1,spaceBetween:20,loop:true,pagination:{el:'.swiper-pagination',clickable:true},breakpoints:{768:{slidesPerView:2},1024:{slidesPerView:3}}});
+        document.querySelectorAll('.faq-btn').forEach(btn=>{btn.addEventListener('click',()=>{const ans=btn.nextElementSibling;ans.classList.toggle('hidden');const icon=btn.querySelector('.fa-chevron-down');icon.classList.toggle('rotate-180');});});
+        document.getElementById('mobileMenuBtn').addEventListener('click',()=>{document.getElementById('mobileMenu').classList.toggle('hidden')});
+        document.getElementById('searchInput').addEventListener('input',(e)=>renderProducts(e.target.value));
+        const modal=document.getElementById('productModal'),closeModal=document.getElementById('closeModal');
+        closeModal.onclick=()=>{modal.classList.add('hidden');modal.style.display='none';};
+        window.onclick=(e)=>{if(e.target===modal){modal.classList.add('hidden');modal.style.display='none';}};
+        document.getElementById('orderForm').addEventListener('submit',(e)=>{e.preventDefault();let name=document.getElementById('prodName').value,price=document.getElementById('prodPrice').value,qty=document.getElementById('qty').value,buyer=document.getElementById('buyerName').value,phone=document.getElementById('buyerPhone').value,address=document.getElementById('buyerAddress').value,city=document.getElementById('buyerCity').value,payment=document.getElementById('paymentMethod').value,total=parseInt(price)*parseInt(qty);let text=`Halo AFFA GROSIR, saya ingin membeli produk berikut:%0A%0ANama Produk: ${name}%0AHarga: Rp${parseInt(price).toLocaleString()}%0AJumlah: ${qty}%0ATotal: Rp${total.toLocaleString()}%0AMetode Pembayaran: ${payment}%0ANama Pembeli: ${buyer}%0ANomor HP: ${phone}%0AAlamat: ${address}, ${city}%0A%0AMohon diproses.`;window.open(`https://wa.me/6282156436190?text=${text}`,'_blank');modal.classList.add('hidden');modal.style.display='none';});
+        window.addEventListener('scroll',()=>{const navbar=document.getElementById('navbar');if(window.scrollY>50){navbar.classList.add('navbar-scrolled');}else{navbar.classList.remove('navbar-scrolled');}const btn=document.getElementById('scrollTopBtn');if(window.scrollY>400){btn.classList.remove('opacity-0','invisible');btn.classList.add('opacity-100','visible');}else{btn.classList.add('opacity-0','invisible');btn.classList.remove('opacity-100','visible');}});
+        document.getElementById('scrollTopBtn').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    </script>
+</body>
+</html>
+```
